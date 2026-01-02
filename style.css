@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #F6E7EB;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: #FFFFFF;
+  width: 420px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+  text-align: center;
+  color: #9B4A6A;
+  margin-bottom: 20px;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#inside {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+#inside:focus {
+  outline: none;
+  border-color: #C08A93;
+}
+
+#btn {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #C08A93;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#btn:hover {
+  background-color: #9B4A6A;
+}
+
+.todolist {
+  margin-top: 15px;
+  padding: 0;
+}
+
+.todolist li {
+  list-style: none;
+  background-color: #F3E6EA;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.todolist li:hover {
+  background-color: #EAD2DA;
+}
+
+.delete {
+  background: none;
+  border: none;
+  color: #9B4A6A;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.complete {
+  text-decoration: line-through;
+  color: #9E9E9E;
+}
